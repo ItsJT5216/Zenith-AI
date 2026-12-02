@@ -10,24 +10,24 @@ catalog:
   "next-auth": 5.0.0-beta.32
 
   # Dev tooling
-  eslint: ^10.10.0
-  prettier: ^3.9.6
+  eslint: ^10.16.0
+  prettier: ^3.10.1
   tailwindcss: ^3.4.15
   typescript: ^7.0.2
 
   # Misc
-  zod: ^4.5.4
+  zod: ^4.6.7
 
   # AI
-  ai: ^7.0.96
-  "@ai-sdk/amazon-bedrock": ^5.0.80
-  "@ai-sdk/anthropic": ^4.0.51
-  "@ai-sdk/deepseek": ^3.0.41
-  "@ai-sdk/google": ^4.0.66
-  "@ai-sdk/groq": ^4.0.39
-  "@ai-sdk/mistral": ^4.0.41
-  "@ai-sdk/openai": ^4.0.64
-  "@ai-sdk/react": ^4.0.99
+  ai: ^7.0.184
+  "@ai-sdk/amazon-bedrock": ^5.0.150
+  "@ai-sdk/anthropic": ^4.0.111
+  "@ai-sdk/deepseek": ^3.0.91
+  "@ai-sdk/google": ^4.0.128
+  "@ai-sdk/groq": ^4.0.88
+  "@ai-sdk/mistral": ^4.0.91
+  "@ai-sdk/openai": ^4.0.125
+  "@ai-sdk/react": ^4.0.189
 
   # Tanstack & tRPC
   "@tanstack/react-query": ^5.67.1
@@ -39,7 +39,7 @@ catalogs:
   react19:
     react: 19.0.1
     react-dom: 19.0.1
-    "@types/react": 19.3.0
+    "@types/react": 19.3.3
     "@types/react-dom": 19.3.0
   react18:
     react: 18.3.1
