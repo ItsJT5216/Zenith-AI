@@ -4,8 +4,14 @@ const config: Config.InitialOptions = {
   roots: ['<rootDir>'],
 
   transform: {
-    '^.+\\.tsx?$': ['ts-jest', { diagnostics: false }],
+    // Transform JS as well so ESM-only dependencies (e.g. `ai` v7) are
+    // compiled to CommonJS for Jest's Node 22 runtime.
+    '^.+\\.[tj]sx?$': ['ts-jest', { diagnostics: false, tsconfig: { module: 'commonjs', allowJs: true } }],
   },
+
+  transformIgnorePatterns: [
+    '/node_modules/(?!(ai|@ai-sdk|@workflow|@vercel/oidc)/)',
+  ],
 
   moduleNameMapper: {
     '^obsidian$': '<rootDir>/__mocks__/obsidian.ts',

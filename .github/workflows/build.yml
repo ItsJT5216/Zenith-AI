@@ -51,6 +51,9 @@ jobs:
         working-directory: packages/web
         env:
           NODE_OPTIONS: '--max-old-space-size=4096'
+          # Build-time placeholder: the app validates MODEL_NAME at module load
+          # time, but the production build never calls a model provider.
+          MODEL_NAME: 'gpt-4o-mini'
         run: pnpm build:ci
 
       - name: Build plugin package
