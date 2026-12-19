@@ -13,7 +13,8 @@ catalog:
   eslint: ^10.10.0
   prettier: ^3.9.6
   tailwindcss: ^3.4.15
-  typescript: ^7.0.2
+  # typescript-eslint ^8 (peer <6.1.0) and ts-jest 29 (peer <7) require the TS 6 JS API.
+  typescript: 6.0.3
 
   # Misc
   zod: ^4.5.4
