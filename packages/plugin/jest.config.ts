@@ -10,7 +10,8 @@ const config: Config.InitialOptions = {
   },
 
   transformIgnorePatterns: [
-    '/node_modules/(?!(ai|@ai-sdk|@workflow|@vercel/oidc)/)',
+    // Allow ESM packages in both hoisted and pnpm virtual-store layouts.
+    '/node_modules/(?!(\.pnpm/[^/]+/node_modules/)?(ai|@ai-sdk|@workflow|@vercel/oidc)/)',
   ],
 
   moduleNameMapper: {
